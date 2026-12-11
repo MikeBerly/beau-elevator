@@ -1,6 +1,6 @@
 // Offline support: keeps a copy of the game on the device so it opens without internet.
 // Serves the saved copy immediately and refreshes it in the background when online.
-const CACHE = "beau-elevator-v4";
+const CACHE = "beau-elevator-v5";
 const FILES = ["./", "./index.html", "./icon.png", "./manifest.webmanifest", "./icon-192.png", "./icon-512.png", "./icon-maskable.png"];
 self.addEventListener("install", e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES)).then(() => self.skipWaiting()));
